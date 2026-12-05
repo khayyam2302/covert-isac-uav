@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "covert-isac-uav: simulator, experiments and figures for sensing-assisted covert drone links"
+authors:
+  - family-names: Khan
+    given-names: Muhammad Asghar
+    affiliation: Prince Mohammad Bin Fahd University
+license: MIT
+repository-code: "https://github.com/khayyam2302/covert-isac-uav"

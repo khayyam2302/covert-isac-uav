@@ -1,0 +1,7 @@
+{
+  "title": "covert-isac-uav: simulator, experiments and figures for sensing-assisted covert drone links",
+  "upload_type": "software",
+  "creators": [{"name": "Khan, Muhammad Asghar", "affiliation": "Prince Mohammad Bin Fahd University"}],
+  "license": "MIT",
+  "keywords": ["covert communication", "ISAC", "UAV", "IMM-PDA tracking", "robust beamforming"]
+}
