@@ -1,5 +1,5 @@
 {
-  "title": "covert-isac-uav: simulator, experiments and figures for sensing-assisted covert drone links",
+  "title": "covert-isac-uav: code and data for \"Robust Covert Drone Communication against a Manoeuvring Warden under Imperfect Radar Tracking\"",
   "upload_type": "software",
   "creators": [{"name": "Khan, Muhammad Asghar", "affiliation": "Prince Mohammad Bin Fahd University"}],
   "license": "MIT",

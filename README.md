@@ -1,7 +1,6 @@
 # covert-isac-uav
 
-Simulation code and results for the article "Covert Drone Links That Stay Hidden from a Manoeuvring
-Warden under Imperfect Radar Tracking" by Muhammad Asghar Khan.
+Simulation code and results for the article "Robust Covert Drone Communication against a Manoeuvring Warden under Imperfect Radar Tracking" by Muhammad Asghar Khan.
 
 A ground ISAC station (Alice, 8 x 8 planar array, 3.5 GHz, 20 MHz) sends covert data to a friendly
 UAV (Bob) while tracking a rogue drone (Willie) from radar echoes. Alice shapes the covert beam and
