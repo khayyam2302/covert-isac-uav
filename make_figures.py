@@ -36,8 +36,14 @@ def load(name):
 
 
 def save(fig, name):
+    axes = [a for a in fig.axes if a.get_label() != "<colorbar>"]
+    fig.tight_layout(w_pad=1.5)
+    if len(axes) > 1:  # panel labels a, b, ... as required for multi-panel figures
+        for i, a in enumerate(axes):
+            a.text(-0.14, 1.06, chr(97 + i), transform=a.transAxes, fontsize=11,
+                   fontweight="bold", va="bottom", ha="left")
     fig.savefig(F / f"{name}.pdf")
-    fig.savefig(F / f"{name}.png", dpi=200)
+    fig.savefig(F / f"{name}.png", dpi=300)
     plt.close(fig)
 
 
